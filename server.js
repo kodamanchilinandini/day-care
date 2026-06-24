@@ -6,7 +6,9 @@ const app = express();
 
 app.use(cors());
 app.use(express.json());
-
+app.get("/", (req, res) => {
+  res.send("Daycare Backend is Running 🚀");
+});
 // Routes
 const ChildRoutes = require('./Routes/ChildRoutes')
 app.use("/api/children", ChildRoutes);
