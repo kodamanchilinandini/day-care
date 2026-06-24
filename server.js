@@ -8,7 +8,7 @@ app.use(cors());
 app.use(express.json());
 
 // Routes
-const ChildRoutes = require("./routes/childRoutes");
+const ChildRoutes = require('./Routes/ChildRoutes')
 app.use("/api/children", ChildRoutes);
 
 // MongoDB
